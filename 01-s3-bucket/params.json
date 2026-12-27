@@ -1,0 +1,6 @@
+[
+  { "ParameterKey": "Environment", "ParameterValue": "dev" },
+  { "ParameterKey": "KmsKeyArn", "ParameterValue": "" },
+  { "ParameterKey": "NoncurrentVersionDays", "ParameterValue": "30" },
+  { "ParameterKey": "AccessLogBucketName", "ParameterValue": "" }
+]
